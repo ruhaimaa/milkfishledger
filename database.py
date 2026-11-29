@@ -62,7 +62,7 @@ AKUN_AWAL = [
     ("6106", "Beban Penyusutan", "Beban operasional", "Debit"),
     ("6107",	"Beban Kerugian Piutang",	"Beban operasional",	"Debit"),
     ("6108",	"Beban Lain-lain", "Beban operasional",	"Debit"),
-    ("7101",	"Pendapatan Bunga",	"Pendapatan lain",	"Kredit")
+    ("7101",	"Pendapatan Bunga",	"Pendapatan lain",	"Kredit"),
 ]
 
 KELOMPOK_AKUN = [
