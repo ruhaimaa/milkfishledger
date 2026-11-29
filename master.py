@@ -8,7 +8,7 @@ STATUS = ["Aktif", "Nonaktif"]
 TERMIN = ["Tunai", "Kredit"]
 KATEGORI_ITEM = ["Benih", "Pakan", "Pupuk, kapur, dan obat", "Ikan hasil panen", "Perlengkapan"]
 SATUAN_DEFAULT = {"Benih": "Ekor", "Pakan": "Kg", "Pupuk, kapur, dan obat": "Kg", "Ikan hasil panen": "Kg", "Perlengkapan": "Unit"}
-AKUN_PERSEDIAAN_ITEM = {"Benih": "1104", "Pakan": "1105", "Pupuk, kapur, dan obat": "1106", "Ikan hasil panen": "1107",
+AKUN_PERSEDIAAN_ITEM = {"Benih": "1105", "Pakan & Nutrisi": "1106", "Ikan hasil panen": "1107",
                         "Perlengkapan": "1108"}
 KATEGORI_CUSTOMER = ["Pengepul", "Pedagang", "Pengolah", "Pembeli langsung"]
 KELOMPOK_ASET = {"Bangunan": ("1202", "1203"), "Pompa dan mesin": ("1204", "1205"), "Peralatan": ("1206", "1207"),
@@ -36,7 +36,7 @@ opsi_penjualan = _opsi("SELECT id, no || ' - Rp ' || CAST(total AS INTEGER) AS l
 
 def opsi_akun_persediaan():
     return [(None, "-")] + [(r["kode"], f'{r["kode"]} - {r["nama"]}') for r in
-                            semua("SELECT kode, nama FROM accounts WHERE status='Aktif' AND kode BETWEEN '1104' AND '1108' ORDER BY kode")]
+                            semua("SELECT kode, nama FROM accounts WHERE status='Aktif' AND kode BETWEEN '1105' AND '1108' ORDER BY kode")]
 
 
 def opsi_akun_semua():
@@ -434,7 +434,7 @@ def simpan_saldo_awal(user: dict, tanggal, baris: list, finalisasi: bool):
         if abs(-peta.get("2101", 0) - utg) > 0.005:
             return False, "Rincian utang per supplier harus sama dengan akun Utang Usaha."
         # persediaan awal: kuantitas dan nilai per item harus sama dengan akun persediaan
-        for kode in ("1104", "1105", "1106", "1107"):
+        for kode in ("1105", "1106", "1107"):
             nilai = satu("SELECT COALESCE(SUM(o.nilai),0) AS n FROM opening_stock o JOIN items i ON i.id=o.item_id WHERE i.akun_persediaan = ?", (kode,))["n"]
             if abs(peta.get(kode, 0) - nilai) > 0.005:
                 return False, f"Nilai persediaan awal per item harus sama dengan saldo awal akun {kode}."
