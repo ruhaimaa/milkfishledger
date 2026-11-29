@@ -16,7 +16,7 @@ PERSEDIAAN_BAHAN = ("1105", "1106")   # 1105 benih, 1106 pakan (1104 = cadangan 
 PERSEDIAAN_IKAN = "1107"
 PERSEDIAAN = PERSEDIAAN_BAHAN + (PERSEDIAAN_IKAN,)
 KAS_BANK = ("1101", "1102")
-BEBAN_SUSUT = {"1203": "6107", "1205": "6108", "1207": "6109", "1209": "6110"}   # akun akumulasi -> akun beban penyusutan
+BEBAN_SUSUT = {"1203": "6106", "1205": "6106", "1207": "6106", "1209": "6106"}   # akun akumulasi -> akun beban penyusutan
 IKHTISAR, MODAL, PRIVE = "3103", "3101", "3102"
 
 MODE = {"semua": "", "sebelum_penyesuaian": "AND e.jenis NOT IN ('penyesuaian','penutup')",
