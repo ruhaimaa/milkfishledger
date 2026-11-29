@@ -61,7 +61,7 @@ def peringatan_owner() -> list:
         out.append(f"{n} draft transaksi belum diposting")
     bulan = hari_ini().strftime("%Y-%m")
     mulai, akhir = ak.rentang_bulan(bulan)
-    if satu("SELECT 1 AS x FROM items WHERE status='Aktif' AND akun_persediaan IN ('1104','1105','1106','1107')") and not satu(
+    if satu("SELECT 1 AS x FROM items WHERE status='Aktif' AND akun_persediaan IN ('1105','1106','1107')") and not satu(
             "SELECT 1 AS x FROM stock_counts WHERE status='Final' AND tanggal BETWEEN ? AND ?", (mulai.isoformat(), akhir.isoformat())):
         out.append(f"Stok opname bulan {bulan} belum dilakukan")
     lalu = [p["bulan"] for p in semua("SELECT bulan FROM periods WHERE status='Terbuka' AND bulan < ? ORDER BY bulan", (bulan,))]
