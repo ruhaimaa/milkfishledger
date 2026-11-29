@@ -151,7 +151,7 @@ def _saldo_awal(user: dict):
                "Isi saldo awal piutang dan utang di Data Master > Customer dan Supplier.")
 
     st.markdown("**Persediaan awal (kuantitas dan nilai per item)**")
-    items = semua("SELECT i.id, i.kode, i.nama, i.satuan, i.akun_persediaan FROM items i WHERE i.status='Aktif' AND i.akun_persediaan IN ('1104','1105','1106','1107') ORDER BY i.kode")
+    items = semua("SELECT i.id, i.kode, i.nama, i.satuan, i.akun_persediaan FROM items i WHERE i.status='Aktif' AND i.akun_persediaan IN ('1105','1106','1107') ORDER BY i.kode")
     os_ = {r["item_id"]: r for r in semua("SELECT * FROM opening_stock")}
     dfi = pd.DataFrame([{"ID": i["id"], "Item": f'{i["kode"]} - {i["nama"]}', "Akun": i["akun_persediaan"], "Satuan": i["satuan"],
                          "Jumlah": float(os_.get(i["id"], {}).get("jumlah", 0)), "Nilai (Rp)": float(os_.get(i["id"], {}).get("nilai", 0))} for i in items])
