@@ -21,19 +21,22 @@ USERS_AWAL = [
 
 
 AKUN_AWAL = [
-    ("1101", "Kas", "Aset lancar", "Debit"), ("1102", "Bank", "Aset lancar", "Debit"),
+    ("1101", "Kas Tunai", "Aset lancar", "Debit"),
+    ("1102", "Kas di Bank",	"Aset lancar", "Debit"),
     ("1103", "Piutang Usaha", "Aset lancar", "Debit"),
-    ("1104", "Persediaan Benih Bandeng", "Aset lancar", "Debit"),
-    ("1105", "Persediaan Pakan", "Aset lancar", "Debit"),
-    ("1106", "Persediaan Pupuk, Kapur, dan Obat", "Aset lancar", "Debit"),
-    ("1107", "Persediaan Ikan Bandeng Hasil Panen", "Aset lancar", "Debit"),
-    ("1108", "Perlengkapan", "Aset lancar", "Debit"), ("1109", "Biaya Dibayar di Muka", "Aset lancar", "Debit"),
-    ("1201", "Tanah dan Tambak", "Aset tetap", "Debit"), ("1202", "Bangunan dan Gubuk Jaga", "Aset tetap", "Debit"),
-    ("1203", "Akumulasi Penyusutan Bangunan", "Kontra aset", "Kredit"),
-    ("1204", "Pompa, Mesin, dan Kincir", "Aset tetap", "Debit"),
-    ("1205", "Akumulasi Penyusutan Pompa dan Mesin", "Kontra aset", "Kredit"),
-    ("1206", "Peralatan Budidaya", "Aset tetap", "Debit"),
-    ("1207", "Akumulasi Penyusutan Peralatan", "Kontra aset", "Kredit"),
+    ("1104", "Cadangan Kerugian Piutang"	"Aset lancar"	"Debit"),
+    ("1105",	"Persediaan Benih Bandeng",	"Aset lancar",	"Debit"),
+    ("1106",	"Persediaan Pakan & Nutrisi",	"Aset lancar"	"Debit"),
+    ("1107",	"Persediaan Ikan Bandeng Hasil Panen",	"Aset lancar",	"Debit"),
+    ("1108",	"Perlengkapan",	"Aset lancar",	"Debit"),
+    ("1109",	"PPh Dibayar di Muka",	"Aset lancar",	"Debit"),
+    ("1201",	"Tanah dan Tambak", "Aset tetap",	"Debit"),
+    ("1202",	"Bangunan dan Saung Tambak",	"Aset tetap",	"Debit"),
+    ("1203",	"Akumulasi Penyusutan Bangunan",	"Kontra aset",	"Kredit"),
+    ("1204",	"Pompa & Mesin Tambak",	"Aset tetap",	"Debit"),
+    ("1205",	"Akumulasi Penyusutan Pompa dan Mesin",	"Kontra aset",	"Kredit"),
+    ("1206",	"Peralatan Budidaya",	"Aset tetap",	"Debit"),
+    ("1207",	"Akumulasi Penyusutan Peralatan",	"Kontra aset",	"Kredit"),
     ("1208", "Kendaraan", "Aset tetap", "Debit"), ("1209", "Akumulasi Penyusutan Kendaraan", "Kontra aset", "Kredit"),
     ("2101", "Utang Usaha", "Liabilitas jangka pendek", "Kredit"),
     ("2102", "Utang Gaji", "Liabilitas jangka pendek", "Kredit"),
@@ -57,8 +60,9 @@ AKUN_AWAL = [
     ("6104", "Beban Pengiriman", "Beban operasional", "Debit"),
     ("6105", "Beban Perlengkapan", "Beban operasional", "Debit"),
     ("6106", "Beban Penyusutan", "Beban operasional", "Debit"),
-    ("6107", "Beban Administrasi", "Beban operasional", "Debit"),
-    ("6108", "Beban Lain-lain", "Beban operasional", "Debit"),
+    ("6107",	"Beban Kerugian Piutang",	"Beban operasional",	"Debit"),
+    ("6108",	"Beban Lain-lain", "Beban operasional",	"Debit"),
+    ("7101",	"Pendapatan Bunga",	"Pendapatan lain",	"Kredit")
 ]
 
 KELOMPOK_AKUN = [
